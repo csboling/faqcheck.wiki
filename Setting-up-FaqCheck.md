@@ -28,6 +28,10 @@ The first step is to set up FaqCheck as an application that is authorized to int
 
 - Choose a name for the registered app (e.g. FaqCheck) and add a "Redirect URI" ending with `/microsoft-callback`. For instance, if your FaqCheck installation is accessible at `https://example.org/faqcheck`, use `https://example.org/faqcheck/microsoft-callback`.
 
+#### Restricting the app to only be editable by some users
+
+Searching for and exporting data does not require a sign-in; anyone who can reach the FaqCheck web interface or teams bot can make read-only use of the app. The default configuration described above allows anyone in your organization with a Microsoft account to sign in to FaqCheck and therefore edit data. You may wish to restrict who is able to sign in to the app so that only some users in your organization are able to edit data. This additional configuration is described by the Microsoft documentation [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-restrict-your-app-to-a-set-of-users).
+
 ### Permissions for SharePoint access
 
 FaqCheck is able to retrieve agency information from an Excel spreadsheet stored in SharePoint. To do this, FaqCheck needs to be granted certain permissions to access Microsoft Graph. 
