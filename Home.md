@@ -1,1 +1,3 @@
-Welcome to the faqcheck wiki!
+FaqCheck is an application for managing lists of agencies (e.g. food distributions, legal resources, healthcare resources) collected from multiple sources and making this information searchable for end users.
+
+For some background information on the problems this app was built to solve, see the [Roadrunner Food Bank case study](https://github.com/csboling/faqcheck/wiki/Case-study:-Roadrunner-Food-Bank).
